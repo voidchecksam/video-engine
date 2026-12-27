@@ -1,0 +1,14 @@
+# Copy to engine.toml and fill in. engine.toml is ignored by git.
+# Forward slashes, in quotes. Only the voice step needs the first three.
+
+# The python.exe of the environment Chatterbox is installed in
+chatterbox_python = ""
+# The folder with the Chatterbox Turbo weights
+chatterbox_model = ""
+# A faster-whisper model folder (large-v3-turbo)
+whisper_model = ""
+# Optional: a folder with the MIT/ast-finetuned-audioset-10-10-0.4593 model. With it the voice step checks that a
+# [laugh] or [cough] can really be heard. Without it that check is skipped.
+sound_model = ""
+# Optional: where voices, recordings and renders go. Empty means var/ in this repository.
+data_dir = ""

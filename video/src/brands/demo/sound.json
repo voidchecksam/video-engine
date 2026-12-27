@@ -1,0 +1,9 @@
+{
+  "turn": [{"offset": 0, "cue": "whoosh", "gain": -19}],
+  "beats": {
+    "pop": [{"offset": 0, "cue": "pop", "gain": -16}],
+    "count": [{"offset": 0, "cue": "tick", "gain": -22, "rate": 7, "min": 3}],
+    "land": [{"offset": 0, "cue": "impact", "gain": -14}],
+    "ding": [{"offset": 0, "cue": "ding", "gain": -18}]
+  }
+}

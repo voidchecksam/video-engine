@@ -1,0 +1,26 @@
+{
+  "name": "clipnet-video",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Scenes and render setup for the video engine.",
+  "scripts": {
+    "studio": "remotion studio",
+    "compositions": "remotion compositions src/styleframes/index.ts",
+    "render": "remotion render src/styleframes/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "@remotion/zod-types": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.1"
+  }
+}

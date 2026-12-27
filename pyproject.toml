@@ -1,0 +1,25 @@
+[project]
+name = "clipnet"
+version = "0.1.0"
+description = "A video engine: a script and a folder of scenes in, a narrated, mixed, captioned video out."
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+    "faster-whisper",
+    "nvidia-cublas-cu12 ; sys_platform == 'win32'",
+    "nvidia-cudnn-cu12>=9,<10 ; sys_platform == 'win32'",
+    "numpy",
+    "psutil",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+required-environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["integration: needs ffmpeg on PATH"]

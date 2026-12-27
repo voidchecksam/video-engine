@@ -1,0 +1,23 @@
+{
+  "brand": "demo",
+  "ep": "ep01",
+  "shape": "mini",
+  "composition": "Demo",
+  "lines": 15,
+  "scenes": [
+    {"id": "ask", "type": "title", "line": 0, "turn": "cut", "props": {"top": "How long is", "big": "1,000,000", "under": "seconds?", "at": ["L0+0.10", "L0+1.00"]}},
+    {"id": "million", "type": "count", "line": 2, "turn": "slide", "props": {"label": "A million seconds is", "to": 11.5, "digits": 1, "unit": "days", "note": "a short holiday", "at": ["L2", "L2+2.60", "L2+2.60"], "beats": [{"beat": "count", "at": "L2", "to": "L2+2.40"}, {"beat": "land", "at": "L2+2.60"}]}},
+    {"id": "versus", "type": "bars", "line": 4, "turn": "fade", "props": {"heading": "Change one letter", "bars": [{"name": "a million seconds", "value": 11.57, "shown": "11.5 days"}, {"name": "a billion seconds", "value": 11574, "shown": "31.7 years"}], "at": ["L4+0.20", "L5"], "beats": [{"beat": "pop", "at": "L4+0.20"}, {"beat": "land", "at": "L5+1.50"}]}},
+    {"id": "squares", "type": "setpiece", "line": 9, "turn": "fade", "component": "Squares", "props": {"beats": [{"beat": "ding", "at": "L10+0.60"}]}},
+    {"id": "trillion", "type": "count", "line": 11, "turn": "slide", "props": {"label": "A trillion seconds is about", "to": 32000, "unit": "years", "note": "long before the first farm", "at": ["L11+1.20", "L12+1.20", "L13"], "beats": [{"beat": "count", "at": "L11+1.20", "to": "L12+1.00"}, {"beat": "land", "at": "L12+1.20"}]}},
+    {"id": "bye", "type": "title", "line": 14, "turn": "fade", "props": {"top": "millions and billions", "big": "≠", "under": "not twins", "at": ["L14", "L14+2.00"]}}
+  ],
+  "holds": [
+    {"at": "L2+3.10", "seconds": 4.0, "words": "one letter"},
+    {"at": "L7+2.00", "seconds": 4.0, "words": "a thousand times"},
+    {"at": "L12+1.80", "seconds": 4.0, "words": "32,000 years"}
+  ],
+  "shorts": {"hooks": {"S1": ["One letter apart.", "31 years apart."]}, "teases": {"S1": "L6"}, "turn": "cut", "settle": 1.0},
+  "music": [{"track": "demo-bed", "from": "ask", "to": "end"}],
+  "ambience": [{"kind": "wind", "from": "ask", "to": "end", "level": -52}]
+}

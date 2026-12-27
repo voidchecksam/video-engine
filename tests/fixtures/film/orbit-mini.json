@@ -1,0 +1,23 @@
+{
+  "brand": "orbit", "ep": "mini", "shape": "floor", "composition": "OrbitMini", "lines": 40,
+  "scenes": [
+    {"id": "open", "type": "sheet", "line": 0, "turn": "cut",
+     "props": {"notes": [{"beat": "note", "at": "L2+1", "text": "L3 is not a cue here"}, {"beat": "stamp", "at": "L5"}], "clip": {"from": 12.5}}},
+    {"id": "walk", "type": "setpiece", "line": 15, "turn": "slide", "component": "HillWalk"},
+    {"id": "close", "type": "sheet", "line": 30, "turn": "slide", "props": {"notes": [{"beat": "stamp", "at": "L33+0.5"}]}}
+  ],
+  "holds": [
+    {"at": "L9+0.5", "seconds": 4.5, "words": "nobody had looked"},
+    {"at": "L20+0.5", "seconds": 4.5, "words": "the long way"},
+    {"at": "L34+0.5", "seconds": 4.5, "words": "one more guess"}
+  ],
+  "sounds": [
+    {"at": "L7+0.35", "cue": "impact", "gain": -11},
+    {"at": "L2+1.6", "to": "L2+2.9", "count": 9, "cue": "tick", "gain": -22}
+  ],
+  "ambience": [{"kind": "fire", "from": "open", "to": "walk", "level": -44}],
+  "music": [{"track": "quiet-loop", "from": "open", "to": "close"}],
+  "shorts": {"hooks": {"S1": ["It starts on a hill.", "A short walk"], "S2": ["Then it got longer.", "A longer walk"]},
+             "teases": {"S1": "L13+3.0"}},
+  "captions": {"merges": [[["binger"], "Binger"]]}
+}
